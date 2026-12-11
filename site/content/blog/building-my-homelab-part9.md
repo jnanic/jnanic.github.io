@@ -1,8 +1,8 @@
 ---
 title: "Building My Proxmox Homelab, Part 9: Turning a ThinkPad Into a Compute Node"
 description: "How I put a ThinkPad GPU to work from my Mac, what the benchmarks showed about power and heat, and what Daedalus still needs to run unattended."
-publishedDate: "2026-11-20"
-draft: true
+publishedDate: "2026-12-11"
+draft: false
 tags:
 - Homelab
 - Linux
@@ -14,7 +14,7 @@ tags:
 - Wake-on-LAN
 ---
 
-<img src="/blog/whatismypurpose_daedalus.jpg" alt="Daedalus, the Butter Robot, asks “What is my purpose?” Rick replies, “You upscale videos, fine-tune models, generate images, and crank out photo embeddings.” Daedalus says, “Oh my God.”" width="500" height="748" style="max-width:100%;height:auto">
+<img src="/blog/whatismypurpose_daedalus.png" alt="Daedalus, the Butter Robot, asks what its purpose is. Rick tells it to upscale videos, fine-tune models, create photo embeddings, and vectorize agent memories. Daedalus replies, “Oh my God.”" width="500" height="748" style="max-width:100%;height:auto">
 
 I wanted a general-purpose compute node for the homelab and already had a ThinkPad with a GPU. After moving it onto the Compute network, I used Jupyter over SSH to check that I could work on it from my Mac. [Part 8 covers the network move.](/blog/building-my-homelab-part8/)
 
