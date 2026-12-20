@@ -1,8 +1,8 @@
 ---
 title: "Building My Proxmox Homelab, Part 10: One Lab, Three Maps"
 description: "How I used Homelable to map what shares hardware, which jobs cross VLANs, and what would come back from a backup."
-publishedDate: "2026-11-21"
-draft: true
+publishedDate: "2026-12-20"
+draft: false
 tags:
 - Homelab
 - Homelable
