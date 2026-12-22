@@ -84,3 +84,13 @@ I’d start by testing several sleep-and-wake cycles while I’m there to recove
 A batch of new photos in Immich would give me a job to test. I’d hold the image-analysis jobs in a queue on an always-on host while Daedalus sleeps. An approved service would wake the laptop, then wait for its worker to process a test image before sending the batch.
 
 If the laptop failed to wake or the worker never became ready, I’d leave the jobs queued for a retry and log which step timed out. After the batch finished, Daedalus could go back to sleep once the queue was empty and its other jobs had finished.
+
+## Where Part 9 ends
+
+I could open a notebook on my Mac and run PyTorch on the ThinkPad’s GPU. For now, I’m still the one making sure Daedalus is awake and keeping an eye on the temperature. Before I let Immich send it a batch of photos, I want to see the laptop wake up over Ethernet, finish a long GPU job without throttling, and go back to sleep.
+
+## Coming next
+
+I’d put Daedalus, Paperless, and TrueNAS on three different VLANs. If I shut down the Proxmox host, Paperless and TrueNAS would both go offline. Daedalus would keep running.
+
+In Part 10 I’ll show the three maps I made in Homelable to keep track of shared hardware, connections across VLANs, and what I’d need to restore after a failure.

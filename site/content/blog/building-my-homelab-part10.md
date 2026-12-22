@@ -143,4 +143,12 @@ Adding the staging proxy in November gave me a reason to open all three canvases
 
 I update the maps after a change goes live, when I can check where something runs and what it actually uses. The private map also links to the runbooks. I revisit those links when a runbook moves or the underlying setup changes. When I swap a cable, move a guest, or change a mount, I can update the view that explains the change.
 
-The maps now show where the proxy runs and where I keep its recovery material. When I was still designing it, the proposal, the review comments, and several unfinished edits lived on my Mac. In Part 11 I’ll show how I moved that work into a Linux VM and checked that I could pick up the same review there.
+## Where Part 10 ends
+
+I can now trace that receipt in Paperless across all three maps. If I lose the application VM, I know which backup holds the database record and which TrueNAS share to remount. If I lose the storage pool too, its snapshots go with it. I’d need another copy of the PDF.
+
+## Coming next
+
+The staging proxy takes up one small box on the first map. When I was designing it, the Caddy proposal, the review comments, and my unfinished Git changes were all on my Mac. I wanted a separate place for my agent to run tests so its scripts couldn’t reach my personal files.
+
+In Part 11 I’ll show how I moved my Codex workspace into an Ubuntu VM on the same Mac and picked up the Caddy review where I’d left off.
