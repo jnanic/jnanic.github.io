@@ -1,8 +1,8 @@
 ---
 title: "Building My Proxmox Homelab, Part 11: Moving My Agent Workspace to a Linux VM"
 description: "How I moved my Codex workspace and unfinished Git work to an Ubuntu VM on my Mac, then picked up the Caddy review and ran the checks there."
-publishedDate: "2026-11-22"
-draft: true
+publishedDate: "2027-01-01"
+draft: false
 tags:
 - Homelab
 - Linux
